@@ -1,0 +1,90 @@
+:root {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #17152f;
+    background: #f8f8fc;
+    color-scheme: light;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#root {
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+a {
+    text-decoration: none;
+    touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #526fe5;
+    outline-offset: 2px;
+}
+
+/* Smooth interactive elements */
+
+button,
+a,
+input,
+textarea,
+select {
+    transition: border-color 0.2s ease,
+                background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+/* Accessible reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 650px) {
+    input:not([type="checkbox"]):not([type="radio"]),
+    select,
+    textarea {
+        font-size: 16px;
+    }
+
+    #root button {
+        min-width: 44px;
+        min-height: 44px;
+    }
+}

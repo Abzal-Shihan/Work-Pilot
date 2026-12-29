@@ -1,0 +1,442 @@
+.employees-page {
+    width: 100%;
+}
+
+.employees-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.employees-heading h1 {
+    font-size: 29px;
+    color: #17152f;
+    margin: 8px 0;
+}
+
+.employees-heading p {
+    font-size: 13px;
+    color: #89889a;
+}
+
+.add-employee-button,
+.submit-employee-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: #2110b8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 17px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-employee-button:hover,
+.submit-employee-button:hover {
+    background: #171087;
+}
+
+.employee-success {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: #e8f8ef;
+    color: #258b58;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.employee-form-card,
+.employee-list-card {
+    background: white;
+    border: 1px solid #ededf2;
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.employee-form-card h2,
+.employee-list-heading h2 {
+    font-size: 17px;
+    color: #17152f;
+}
+
+.employee-form-card > p,
+.employee-list-heading p {
+    color: #9291a1;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.employee-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.employee-photo-upload {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px dashed #dfe3ed;
+    border-radius: 10px;
+    background: #fafbfe;
+}
+
+.employee-photo-avatar {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eeedff;
+    color: #5141bd;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.employee-photo-input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    min-width: 0;
+}
+
+.employee-photo-input label {
+    color: #393752;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.employee-photo-input label span,
+.employee-photo-input small {
+    color: #9291a1;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.employee-photo-input input {
+    max-width: 100%;
+    font-size: 12px;
+}
+
+.remove-employee-photo {
+    min-height: 36px;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 7px;
+    background: #f0efff;
+    color: #5141bd;
+    font-size: 11px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #393752;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #e5e5ed;
+    border-radius: 8px;
+    outline: none;
+    font-size: 12px;
+    color: #17152f;
+    background: white;
+}
+
+.form-group input:focus {
+    border-color: #2110b8;
+    box-shadow: 0 0 0 3px rgba(33, 16, 184, 0.08);
+}
+
+.employee-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.cancel-button {
+    padding: 11px 18px;
+    border: 1px solid #e5e5ed;
+    background: white;
+    border-radius: 8px;
+    color: #77768a;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.employee-list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.employee-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8f8fb;
+    border: 1px solid #ededf2;
+    padding: 12px 14px;
+    border-radius: 8px;
+    color: #9998a8;
+    margin-bottom: 20px;
+}
+
+.employee-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    min-width: 0;
+    font-size: 12px;
+    color: #17152f;
+}
+
+.employees-table-wrapper {
+    overflow-x: auto;
+}
+
+.employees-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+    text-align: left;
+}
+
+.employees-table th {
+    background: #f8f8fb;
+    color: #89889a;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.employees-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #f0f0f4;
+    font-size: 11px;
+    color: #55546a;
+}
+
+.employee-table-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.employee-onboarding-progress {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 100px;
+}
+
+.employee-onboarding-progress progress {
+    width: 65px;
+    height: 8px;
+    accent-color: #526fe5;
+}
+
+.employee-onboarding-progress span {
+    white-space: nowrap;
+    color: #59647a;
+    font-size: 11px;
+}
+
+.employee-onboarding-details {
+    position: relative;
+    color: #425b9d;
+    font-size: 10px;
+}
+
+.employee-onboarding-details summary {
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.employee-onboarding-details ul {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 5;
+    width: min(250px, 75vw);
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    margin: 6px 0 0;
+    list-style: none;
+    border: 1px solid #e5e9f1;
+    border-radius: 9px;
+    background: white;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+.employee-onboarding-details li {
+    display: flex;
+    gap: 7px;
+    color: #59647a;
+    line-height: 1.4;
+}
+
+.employee-onboarding-details li span {
+    color: #526fe5;
+}
+
+.employee-table-profile > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.employee-table-profile strong {
+    color: #292740;
+    font-size: 12px;
+}
+
+.employee-table-profile span {
+    color: #9998a8;
+    font-size: 10px;
+}
+
+.employee-type-badge {
+    background: #f0efff;
+    color: #5141bd;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.eligibility-yes {
+    color: #258b58;
+    font-weight: 700;
+}
+
+.eligibility-no {
+    color: #d18b2e;
+    font-weight: 700;
+}
+
+.employees-loading,
+.employees-empty {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #9998a8;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    .employees-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .employee-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-photo-upload {
+        align-items: flex-start;
+    }
+
+    .employee-form-card,
+    .employee-list-card {
+        padding: 17px;
+    }
+
+    .employee-list-heading {
+        gap: 10px;
+    }
+
+    .employees-table-wrapper {
+        overflow: visible;
+    }
+
+    .employees-table {
+        display: block;
+        min-width: 0;
+    }
+
+    .employees-table thead {
+        display: none;
+    }
+
+    .employees-table tbody {
+        display: grid;
+        gap: 12px;
+    }
+
+    .employees-table tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 14px;
+        padding: 15px;
+        border: 1px solid #edf0f5;
+        border-radius: 12px;
+        background: #fff;
+    }
+
+    .employees-table td {
+        display: flex;
+        min-width: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px 0;
+        border: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .employees-table td::before {
+        content: attr(data-label);
+        color: #929bad;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+    }
+
+    .employees-table td:first-child {
+        grid-column: 1 / -1;
+        padding-top: 0;
+        border-bottom: 1px solid #edf0f5;
+    }
+
+    .employee-table-profile {
+        min-width: 0;
+    }
+
+    .employee-table-profile span {
+        overflow-wrap: anywhere;
+    }
+}

@@ -1,0 +1,124 @@
+.toast-container {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 99999;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    width: 360px;
+    max-width: calc(100vw - 32px);
+
+    pointer-events: none;
+}
+
+.workpilot-toast {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    padding: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.15);
+
+    pointer-events: auto;
+}
+
+.toast-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.toast-task-assigned .toast-icon {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.toast-task-submitted .toast-icon {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.toast-employee-stuck .toast-icon {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.toast-mentor-reply .toast-icon {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.toast-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.toast-content strong {
+    display: block;
+
+    color: #111827;
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.toast-content p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+
+    margin: 0 0 7px;
+    overflow-wrap: anywhere;
+}
+
+.toast-content span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.toast-close {
+    border: none;
+    background: transparent;
+
+    color: #94a3b8;
+
+    cursor: pointer;
+    padding: 3px;
+
+    transition: color 0.2s;
+}
+
+.toast-close:hover {
+    color: #111827;
+}
+
+@media (max-width: 600px) {
+    .toast-container {
+        top: 12px;
+        right: 12px;
+        left: 12px;
+
+        width: auto;
+        max-width: none;
+    }
+}
